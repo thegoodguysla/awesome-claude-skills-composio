@@ -166,6 +166,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
+- [The Good Guys AI Search Skills](https://github.com/thegoodguysla/agent-skills) - Measures whether ChatGPT and Perplexity recommend a brand (share of AI answer with sample counts, live DataForSEO data), re-checks tracked buyer questions weekly, and drafts the directory and citation work that moves it. A guided journey runs the steps and resumes from a tracking file. Also includes 66 adapted book-framework skills. MIT. *By [@thegoodguysla](https://github.com/thegoodguysla)*
 
 ### Communication & Writing
 
